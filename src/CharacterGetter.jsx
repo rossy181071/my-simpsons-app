@@ -12,8 +12,6 @@ function CharacterGetter({ page: initialPage, callback}) {
         })
         .catch(e => console.log(e))
     }, [])
-
-    return <></>
 }
 
 export default CharacterGetter 
