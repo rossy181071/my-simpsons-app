@@ -1,17 +1,12 @@
-
-function Header(){
-
+function Header({callback}) {
     return(
         <header>
             <h1>My Simpson app</h1>
             <nav>
                 <ul>
-                  <li><a href="#">Homero</a></li>
-                  <li><a href="#">Marge</a></li>
-                  <li><a href="#">Lisa</a></li>
-                  <li><a href="#">Barth</a></li>
-                  <li><a href="#">Moe</a></li>
-                  <li><a href="#">Flanders</a></li>
+                  <li id="characters" onClick={callback}>Personajes</li>
+                  <li id="locations" onClick={callback}>Lugares</li>
+                  <li id="episodes" onClick= {callback}>Episodes</li>
                 </ul>
             </nav>
             <hr></hr>
